@@ -1,0 +1,1 @@
+<article class="card"><div class="visual"><?=e($p['icon'])?></div><small><?=e($p['category'])?> · <?=e($p['brand'])?></small><h3><?=e($p['name'])?></h3><b><?=rp($p['price'])?></b><form method="post" action="keranjang.php"><input type="hidden" name="id" value="<?=$p['id']?>"><button name="add">+ Keranjang</button></form></article>
